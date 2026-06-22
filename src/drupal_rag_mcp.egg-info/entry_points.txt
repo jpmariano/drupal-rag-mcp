@@ -1,0 +1,4 @@
+[console_scripts]
+drupal-rag-api = drupal_rag_mcp.api_server:main
+drupal-rag-index = drupal_rag_mcp.index:main
+drupal-rag-mcp = drupal_rag_mcp.mcp_server:main
